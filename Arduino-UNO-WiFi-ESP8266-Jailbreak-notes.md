@@ -31,4 +31,4 @@
 
 # FIRST SUCCESS WITH ESP-LINK
 * Jumping GND to TP_GPIOESP, Jeelabs ESP-link is capable of communicating the ATMEGA vía serial. at 115200 baud. This doesn't solve the custom firmware boot up issue, but gives a minimum functional checkpoint.
-* Good news is that ESP8266's GPIO4 pin is connected to this net, so setting GPIO4 to LOW will activate the 3.3V-5V bridge, and therefore allow for serial commnication.
+* Good news is that ESP8266's GPIO4 pin is connected to this net, so setting GPIO4 to LOW will activate the 3.3V-5V bridge, and therefore allow for serial commnication. With this setup, the jumper won't be necessary.
